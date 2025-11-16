@@ -1,0 +1,13 @@
+{
+  "preferences": {},
+  "mcpServers": {
+    "mcp": {
+      "command": "PATH_TO_NODE",
+      "args": ["PATH_TO_MCP_SERVER"],
+      "env": {
+        "NODE_OPTIONS": "--no-deprecation",
+        "NODE_ENV": "development"
+      }
+    }
+  }
+}
